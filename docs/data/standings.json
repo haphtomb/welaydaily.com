@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T23:44:15.415Z",
+  "updatedAt": "2026-11-30T06:28:25.683Z",
   "competitions": {
     "PL": {
       "name": "Premier League",
@@ -2095,7 +2095,7 @@
         {
           "position": 13,
           "team": "Le Mans FC",
-          "crest": "https://crests.football-data.org/535.png",
+          "crest": "https://upload.wikimedia.org/wikipedia/en/5/57/Le_Mans_FC_logo.svg",
           "played": 12,
           "won": 3,
           "draw": 5,
