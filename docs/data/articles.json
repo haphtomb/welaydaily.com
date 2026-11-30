@@ -1,6 +1,52 @@
 {
   "articles": [
     {
+      "id": "timber-s-late-heroics-secure-dramatic-draw-for-arsenal-against-manchester-city-a-461327fc74b6",
+      "headline": "Timber's Late Heroics Secure Dramatic Draw for Arsenal Against Manchester City Amidst VAR Outcry",
+      "league": "Premier League",
+      "summary": "Arsenal dramatically fought back twice to secure a 2-2 draw against reigning champions Manchester City at the Emirates Stadium yesterday, maintaining their position atop the Premier League table. The thrilling encounter was marred by significant VAR controversy in the dying moments, leaving City players and staff furious over a denied penalty decision.",
+      "body": "A pulsating Premier League clash on Sunday saw Arsenal salvage a crucial point against Manchester City, coming from behind twice in a feisty 2-2 draw. Erling Haaland initially put City ahead in the 34th minute, but Kai Havertz quickly responded for Arsenal, leveling the score just six minutes later before halftime.\n\nCity regained the lead early in the second half through Enzo Fernández in the 48th minute, setting the stage for a tense finale. However, Arsenal's Jurrien Timber emerged as the hero, bundling home an equalizer in the 83rd minute to ensure the Gunners shared the spoils. The match was a fiery affair, with referee John Brooks issuing eight yellow cards throughout the contest.\n\nPost-match discussions were dominated by a contentious VAR decision that denied Manchester City a late penalty after Josko Gvardiol's header appeared to strike Viktor Gyokeres' hand in the box. This incident, coupled with Arsenal manager Mikel Arteta receiving a touchline ban for his animated protests, added to the dramatic narrative of a crucial top-of-the-table encounter.",
+      "tags": [
+        "Arsenal",
+        "Manchester City",
+        "Premier League",
+        "Jurrien Timber"
+      ],
+      "image": "images/timber-s-late-heroics-secure-dramatic-draw-for-arsenal-against-manchester-city-a-461327fc74b6.svg",
+      "publishedAt": "2026-11-30T22:02:30.468Z"
+    },
+    {
+      "id": "foster-s-stoppage-time-heroics-force-decisive-game-3-for-dynamo-554de9867fb6",
+      "headline": "Foster's Stoppage-Time Heroics Force Decisive Game 3 for Dynamo",
+      "league": "MLS",
+      "summary": "Houston Dynamo secured a dramatic 3-2 victory over the San Jose Earthquakes, propelled by a late stoppage-time goal from Lyle Foster. This thrilling comeback win in Game 2 of their playoff series forces a winner-take-all third match.",
+      "body": "The Houston Dynamo kept their Audi 2026 MLS Cup Playoffs hopes alive with a sensational 3-2 triumph against the San Jose Earthquakes on Saturday afternoon, November 28, 2026. After initially taking a two-goal lead through Mateusz Bogusz in the sixth minute and Lucas Halter in the thirteenth, Houston saw their advantage vanish as San Jose mounted a second-half comeback. Ousseni Bouda narrowed the deficit in the 58th minute, followed by Paul Marie's equalizer in the 68th, setting the stage for a tense finale.\n\nWith the match seemingly headed for extra time, Lyle Foster emerged as the hero for the Dynamo, netting a crucial goal in second-half stoppage time. This dramatic late strike secured the victory, ensuring the Best-of-3 Round One series will go the distance.\n\nThe decisive Game 3 is now scheduled for Wednesday, December 2, at PayPal Park in San Jose. The winner of this highly anticipated match will advance to face the Western Conference's top seed, Vancouver Whitecaps FC, in the Conference Semifinals.",
+      "tags": [
+        "MLS Playoffs",
+        "Houston Dynamo",
+        "San Jose Earthquakes",
+        "Lyle Foster"
+      ],
+      "image": "images/foster-s-stoppage-time-heroics-force-decisive-game-3-for-dynamo-554de9867fb6.svg",
+      "publishedAt": "2026-11-30T22:02:58.451Z"
+    },
+    {
+      "id": "caf-champions-league-group-stage-kicks-off-with-thrilling-encounters-7ee354c86d0a",
+      "headline": "CAF Champions League Group Stage Kicks Off with Thrilling Encounters",
+      "league": "CAF Champions League",
+      "summary": "The highly anticipated group stage of the TotalEnergies CAF Champions League for the 2026/27 season commenced this past weekend, featuring eight compelling matches across the African continent. This marks a significant moment as the Video Assistant Referee (VAR) system is implemented for the first time at this crucial phase of the competition.",
+      "body": "African club football's premier competition, the TotalEnergies CAF Champions League, ignited its group stage over the weekend, with sixteen elite teams beginning their quest for continental glory. Fans witnessed the opening round of fixtures on Saturday, November 28th, and Sunday, November 29th, across various stadiums.\n\nKey matchups highlighted the weekend's action. Egyptian giants Zamalek hosted Tunisian formidable Club Africain in a highly anticipated clash on Saturday. Elsewhere, four-time champions Espérance Sportive de Tunis welcomed Angola's Wiliete SC, a team that caused a major upset by eliminating defending champions Mamelodi Sundowns in the preliminary rounds. Sunday's fixtures included Tanzania's Simba SC facing off against South Africa's Orlando Pirates.\n\nA notable development for this season's group stage is the introduction of Video Assistant Referee (VAR) technology, marking its debut at this phase of the tournament. This implementation aims to enhance fairness and accuracy in officiating as the competition intensifies towards the knockout rounds, where teams vie for a substantial prize fund.",
+      "tags": [
+        "CAF Champions League",
+        "African Football",
+        "Group Stage",
+        "Zamalek",
+        "Club Africain"
+      ],
+      "image": "images/caf-champions-league-group-stage-kicks-off-with-thrilling-encounters-7ee354c86d0a.svg",
+      "publishedAt": "2026-11-30T22:03:23.239Z"
+    },
+    {
       "id": "cherki-s-late-strike-rescues-point-for-manchester-city-against-napoli-7dcf0d9c4697",
       "headline": "Cherki's Late Strike Rescues Point for Manchester City Against Napoli",
       "league": "Champions League",
@@ -866,53 +912,7 @@
       ],
       "image": "images/simeone-makes-history-as-atl-tico-madrid-dominates-getafe-9a1d9d353868.svg",
       "publishedAt": "2026-11-23T01:27:00.399Z"
-    },
-    {
-      "id": "caf-launches-groundbreaking-u-17-women-s-afcon-for-youth-development-0648b67fa1bc",
-      "headline": "CAF Launches Groundbreaking U-17 Women's AFCON for Youth Development",
-      "league": "Other",
-      "summary": "The Confederation of African Football has officially approved the creation of a new U-17 Women's Africa Cup of Nations, aiming to significantly enhance youth development and provide crucial international exposure for emerging female talent across the continent. This landmark decision seeks to bolster women's football by establishing a structured pathway for young players to hone their skills and compete at a high level.",
-      "body": "At its Executive Committee meeting held in Abuja, Nigeria, the Confederation of African Football (CAF) made a pivotal announcement: the introduction of the CAF U-17 Women's Africa Cup of Nations. This new competition represents a significant stride in CAF's ongoing commitment to fostering women's football throughout Africa. The tournament is designed to offer invaluable opportunities for young female footballers to gain competitive experience on an international platform, crucial for their development.\n\nThe decision was reached under the leadership of CAF President Dr. Patrice Motsepe, highlighting a concerted effort to strengthen women's football, especially at the youth level. By creating a dedicated continental championship for this age group, CAF aims to establish a robust pathway for emerging talents, enabling them to progress and potentially represent their nations at higher levels. This initiative underscores the organization's vision for a more vibrant and competitive future for women's football in Africa.\n\nMember Associations interested in hosting the inaugural U-17 Women's Africa Cup of Nations now have a three-week window to submit their bids to the CAF Secretariat. While the precise dates for the tournament's first edition are yet to be announced, this approval marks a tangible step towards its realization, promising an exciting new chapter for junior female football on the continent.",
-      "tags": [
-        "African Football",
-        "Women's Football",
-        "Youth Development",
-        "CAF"
-      ],
-      "image": "images/caf-launches-groundbreaking-u-17-women-s-afcon-for-youth-development-0648b67fa1bc.svg",
-      "publishedAt": "2026-11-23T01:27:18.588Z"
-    },
-    {
-      "id": "barcelona-mount-stunning-comeback-to-edge-villarreal-in-five-goal-thriller-874bd0074e06",
-      "headline": "Barcelona Mount Stunning Comeback to Edge Villarreal in Five-Goal Thriller",
-      "league": "La Liga",
-      "summary": "Barcelona staged a remarkable turnaround at Camp Nou today, overcoming a two-goal deficit against Villarreal to secure a dramatic 3-2 victory. The win solidifies their position at the top of the La Liga standings after a captivating encounter.",
-      "body": "Barcelona endured a calamitous start to their home fixture against Villarreal, finding themselves two goals down within the opening seven minutes. Tajon Buchanan broke the deadlock in the fifth minute, swiftly followed by Tani Oluwaseyi doubling Villarreal's advantage just two minutes later, stunning the Camp Nou faithful. The Catalan giants' struggles continued when Lamine Yamal missed a penalty in the 23rd minute, leaving them with a significant uphill battle at halftime.\n\nHowever, Hansi Flick's side emerged from the break with renewed intensity, initiating a spectacular comeback in the second half. Gerard Martin reignited hope in the 57th minute, pulling one back for Barcelona. Just four minutes later, Fermin Lopez netted the equalizer, completing a rapid two-goal burst to draw the teams level.\n\nThe dramatic turnaround was sealed in the 67th minute when Villarreal defender Pau Navarro inadvertently turned the ball into his own net, handing Barcelona a decisive 3-2 lead. This thrilling victory not only showcased Barcelona's resilience but also ensured they maintained their lead at the summit of the La Liga table, fending off challenges from their rivals.",
-      "tags": [
-        "Barcelona",
-        "Villarreal",
-        "La Liga",
-        "Comeback",
-        "Match Report"
-      ],
-      "image": "images/barcelona-mount-stunning-comeback-to-edge-villarreal-in-five-goal-thriller-874bd0074e06.svg",
-      "publishedAt": "2026-11-22T19:07:13.801Z"
-    },
-    {
-      "id": "osimhen-open-to-blockbuster-manchester-united-january-switch-a67956da055f",
-      "headline": "Osimhen Open to Blockbuster Manchester United January Switch",
-      "league": "Transfer News",
-      "summary": "Nigerian international Victor Osimhen is reportedly receptive to a massive £100 million move to Manchester United in the upcoming January transfer window. The prolific Napoli striker's representatives are understood to be gauging interest from Old Trafford, contingent on matching his current wage demands.",
-      "body": "Manchester United are reportedly eyeing a significant reinforcement to their attacking lineup, with Napoli's star forward Victor Osimhen emerging as a prime target for the January transfer window. Sources indicate that the 27-year-old Nigeria international is open to a switch to the Premier League giants, provided United can meet his substantial salary expectations as part of a potential £100 million deal.\n\nThe powerful striker has consistently been linked with top European clubs, and this latest development suggests a concrete possibility of him departing Serie A. Manchester United's pursuit highlights their ambition to bolster their offensive options and add a proven goalscorer to their squad as they prepare for the second half of the season.\n\nWhile formal negotiations are yet to be confirmed, the willingness of Osimhen's camp to consider the move signals a potentially exciting period for transfer activity. Should the deal materialize, it would represent one of the most significant transfers of the winter window, with the Red Devils committing a substantial fee for the highly-rated forward.",
-      "tags": [
-        "Victor Osimhen",
-        "Manchester United",
-        "Napoli",
-        "Transfer Rumours"
-      ],
-      "image": "images/osimhen-open-to-blockbuster-manchester-united-january-switch-a67956da055f.svg",
-      "publishedAt": "2026-11-22T19:07:50.591Z"
     }
   ],
-  "lastRun": "2026-11-30T06:30:56.361Z"
+  "lastRun": "2026-11-30T22:03:27.240Z"
 }
