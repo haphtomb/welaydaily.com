@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T19:55:04.597Z",
+  "updatedAt": "2026-12-07T02:17:06.604Z",
   "competitions": {
     "PL": {
       "name": "Premier League",
@@ -523,13 +523,13 @@
           "position": 3,
           "team": "Club Atlético de Madrid",
           "crest": "https://crests.football-data.org/78.png",
-          "played": 15,
+          "played": 16,
           "won": 11,
           "draw": 1,
-          "lost": 3,
-          "goalsFor": 30,
-          "goalsAgainst": 14,
-          "goalDifference": 16,
+          "lost": 4,
+          "goalsFor": 35,
+          "goalsAgainst": 20,
+          "goalDifference": 15,
           "points": 34,
           "form": []
         },
@@ -537,14 +537,14 @@
           "position": 4,
           "team": "Real Betis Balompié",
           "crest": "https://crests.football-data.org/90.png",
-          "played": 14,
-          "won": 8,
+          "played": 15,
+          "won": 9,
           "draw": 3,
           "lost": 3,
-          "goalsFor": 21,
-          "goalsAgainst": 17,
-          "goalDifference": 4,
-          "points": 27,
+          "goalsFor": 27,
+          "goalsAgainst": 22,
+          "goalDifference": 5,
+          "points": 30,
           "form": []
         },
         {
@@ -1484,13 +1484,13 @@
           "team": "AC Milan",
           "crest": "https://crests.football-data.org/98.png",
           "played": 14,
-          "won": 9,
-          "draw": 4,
+          "won": 10,
+          "draw": 3,
           "lost": 1,
-          "goalsFor": 29,
+          "goalsFor": 30,
           "goalsAgainst": 14,
-          "goalDifference": 15,
-          "points": 31,
+          "goalDifference": 16,
+          "points": 33,
           "form": []
         },
         {
@@ -1677,20 +1677,6 @@
         },
         {
           "position": 18,
-          "team": "Parma Calcio 1913",
-          "crest": "https://crests.football-data.org/112.png",
-          "played": 14,
-          "won": 2,
-          "draw": 3,
-          "lost": 9,
-          "goalsFor": 10,
-          "goalsAgainst": 25,
-          "goalDifference": -15,
-          "points": 9,
-          "form": []
-        },
-        {
-          "position": 19,
           "team": "Udinese Calcio",
           "crest": "https://crests.football-data.org/115.png",
           "played": 14,
@@ -1701,6 +1687,20 @@
           "goalsAgainst": 30,
           "goalDifference": -16,
           "points": 9,
+          "form": []
+        },
+        {
+          "position": 19,
+          "team": "Parma Calcio 1913",
+          "crest": "https://crests.football-data.org/112.png",
+          "played": 14,
+          "won": 2,
+          "draw": 2,
+          "lost": 10,
+          "goalsFor": 10,
+          "goalsAgainst": 26,
+          "goalDifference": -16,
+          "points": 8,
           "form": []
         },
         {
@@ -1940,6 +1940,20 @@
         },
         {
           "position": 2,
+          "team": "Olympique de Marseille",
+          "crest": "https://crests.football-data.org/516.png",
+          "played": 13,
+          "won": 8,
+          "draw": 0,
+          "lost": 5,
+          "goalsFor": 27,
+          "goalsAgainst": 17,
+          "goalDifference": 10,
+          "points": 24,
+          "form": []
+        },
+        {
+          "position": 3,
           "team": "Paris FC",
           "crest": "https://crests.football-data.org/1045.png",
           "played": 13,
@@ -1953,7 +1967,7 @@
           "form": []
         },
         {
-          "position": 3,
+          "position": 4,
           "team": "Olympique Lyonnais",
           "crest": "https://crests.football-data.org/523.png",
           "played": 13,
@@ -1967,7 +1981,7 @@
           "form": []
         },
         {
-          "position": 4,
+          "position": 5,
           "team": "AS Monaco FC",
           "crest": "https://crests.football-data.org/548.png",
           "played": 13,
@@ -1978,20 +1992,6 @@
           "goalsAgainst": 14,
           "goalDifference": 5,
           "points": 23,
-          "form": []
-        },
-        {
-          "position": 5,
-          "team": "Olympique de Marseille",
-          "crest": "https://crests.football-data.org/516.png",
-          "played": 13,
-          "won": 7,
-          "draw": 1,
-          "lost": 5,
-          "goalsFor": 26,
-          "goalsAgainst": 17,
-          "goalDifference": 9,
-          "points": 22,
           "form": []
         },
         {
@@ -2028,12 +2028,12 @@
           "crest": "https://crests.football-data.org/522.png",
           "played": 13,
           "won": 6,
-          "draw": 3,
-          "lost": 4,
+          "draw": 2,
+          "lost": 5,
           "goalsFor": 21,
-          "goalsAgainst": 16,
-          "goalDifference": 5,
-          "points": 21,
+          "goalsAgainst": 17,
+          "goalDifference": 4,
+          "points": 20,
           "form": []
         },
         {
