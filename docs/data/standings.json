@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T22:56:04.400Z",
+  "updatedAt": "2026-12-12T13:49:55.328Z",
   "competitions": {
     "PL": {
       "name": "Premier League",
@@ -607,13 +607,13 @@
           "position": 9,
           "team": "Deportivo Alavés",
           "crest": "https://crests.football-data.org/263.png",
-          "played": 15,
+          "played": 16,
           "won": 5,
           "draw": 5,
-          "lost": 5,
+          "lost": 6,
           "goalsFor": 22,
-          "goalsAgainst": 21,
-          "goalDifference": 1,
+          "goalsAgainst": 23,
+          "goalDifference": -1,
           "points": 20,
           "form": []
         },
@@ -703,6 +703,20 @@
         },
         {
           "position": 16,
+          "team": "Levante UD",
+          "crest": "https://crests.football-data.org/88.png",
+          "played": 16,
+          "won": 3,
+          "draw": 6,
+          "lost": 7,
+          "goalsFor": 21,
+          "goalsAgainst": 27,
+          "goalDifference": -6,
+          "points": 15,
+          "form": []
+        },
+        {
+          "position": 17,
           "team": "RC Celta de Vigo",
           "crest": "https://crests.football-data.org/558.png",
           "played": 15,
@@ -716,7 +730,7 @@
           "form": []
         },
         {
-          "position": 17,
+          "position": 18,
           "team": "Getafe CF",
           "crest": "https://crests.football-data.org/82.png",
           "played": 15,
@@ -727,20 +741,6 @@
           "goalsAgainst": 24,
           "goalDifference": -16,
           "points": 13,
-          "form": []
-        },
-        {
-          "position": 18,
-          "team": "Levante UD",
-          "crest": "https://crests.football-data.org/88.png",
-          "played": 15,
-          "won": 2,
-          "draw": 6,
-          "lost": 7,
-          "goalsFor": 19,
-          "goalsAgainst": 27,
-          "goalDifference": -8,
-          "points": 12,
           "form": []
         },
         {
