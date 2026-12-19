@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T20:55:00.383Z",
+  "updatedAt": "2026-12-19T23:44:23.285Z",
   "competitions": {
     "PL": {
       "name": "Premier League",
@@ -499,9 +499,9 @@
           "won": 17,
           "draw": 0,
           "lost": 1,
-          "goalsFor": 70,
+          "goalsFor": 71,
           "goalsAgainst": 18,
-          "goalDifference": 52,
+          "goalDifference": 53,
           "points": 51,
           "form": []
         },
@@ -584,8 +584,8 @@
           "draw": 1,
           "lost": 9,
           "goalsFor": 28,
-          "goalsAgainst": 36,
-          "goalDifference": -8,
+          "goalsAgainst": 37,
+          "goalDifference": -9,
           "points": 25,
           "form": []
         },
@@ -1488,8 +1488,8 @@
           "draw": 3,
           "lost": 3,
           "goalsFor": 41,
-          "goalsAgainst": 16,
-          "goalDifference": 25,
+          "goalsAgainst": 17,
+          "goalDifference": 24,
           "points": 33,
           "form": []
         },
@@ -1515,9 +1515,9 @@
           "won": 8,
           "draw": 3,
           "lost": 5,
-          "goalsFor": 26,
+          "goalsFor": 27,
           "goalsAgainst": 17,
-          "goalDifference": 9,
+          "goalDifference": 10,
           "points": 27,
           "form": []
         },
