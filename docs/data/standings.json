@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T03:49:33.122Z",
+  "updatedAt": "2026-12-20T11:41:55.558Z",
   "competitions": {
     "PL": {
       "name": "Premier League",
@@ -1539,14 +1539,14 @@
           "position": 8,
           "team": "Bologna FC 1909",
           "crest": "https://crests.football-data.org/103.png",
-          "played": 15,
+          "played": 16,
           "won": 6,
-          "draw": 4,
+          "draw": 5,
           "lost": 5,
           "goalsFor": 19,
           "goalsAgainst": 17,
           "goalDifference": 2,
-          "points": 22,
+          "points": 23,
           "form": []
         },
         {
@@ -1649,6 +1649,20 @@
         },
         {
           "position": 16,
+          "team": "ACF Fiorentina",
+          "crest": "https://crests.football-data.org/99.png",
+          "played": 16,
+          "won": 3,
+          "draw": 4,
+          "lost": 9,
+          "goalsFor": 20,
+          "goalsAgainst": 31,
+          "goalDifference": -11,
+          "points": 13,
+          "form": []
+        },
+        {
+          "position": 17,
           "team": "US Lecce",
           "crest": "https://crests.football-data.org/5890.png",
           "played": 16,
@@ -1659,20 +1673,6 @@
           "goalsAgainst": 33,
           "goalDifference": -18,
           "points": 13,
-          "form": []
-        },
-        {
-          "position": 17,
-          "team": "ACF Fiorentina",
-          "crest": "https://crests.football-data.org/99.png",
-          "played": 15,
-          "won": 3,
-          "draw": 3,
-          "lost": 9,
-          "goalsFor": 20,
-          "goalsAgainst": 31,
-          "goalDifference": -11,
-          "points": 12,
           "form": []
         },
         {
