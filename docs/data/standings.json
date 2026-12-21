@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T21:08:58.254Z",
+  "updatedAt": "2026-12-21T04:11:07.457Z",
   "competitions": {
     "PL": {
       "name": "Premier League",
@@ -513,9 +513,9 @@
           "won": 14,
           "draw": 1,
           "lost": 3,
-          "goalsFor": 45,
+          "goalsFor": 47,
           "goalsAgainst": 14,
-          "goalDifference": 31,
+          "goalDifference": 33,
           "points": 43,
           "form": []
         },
@@ -668,8 +668,8 @@
           "draw": 7,
           "lost": 6,
           "goalsFor": 20,
-          "goalsAgainst": 25,
-          "goalDifference": -5,
+          "goalsAgainst": 27,
+          "goalDifference": -7,
           "points": 19,
           "form": []
         },
@@ -1551,30 +1551,30 @@
         },
         {
           "position": 9,
-          "team": "SSC Napoli",
-          "crest": "https://crests.football-data.org/113.png",
+          "team": "Atalanta BC",
+          "crest": "https://crests.football-data.org/102.png",
           "played": 16,
           "won": 6,
           "draw": 5,
           "lost": 5,
-          "goalsFor": 22,
-          "goalsAgainst": 17,
-          "goalDifference": 5,
+          "goalsFor": 30,
+          "goalsAgainst": 29,
+          "goalDifference": 1,
           "points": 23,
           "form": []
         },
         {
           "position": 10,
-          "team": "Atalanta BC",
-          "crest": "https://crests.football-data.org/102.png",
+          "team": "SSC Napoli",
+          "crest": "https://crests.football-data.org/113.png",
           "played": 16,
-          "won": 6,
-          "draw": 4,
-          "lost": 6,
-          "goalsFor": 29,
-          "goalsAgainst": 29,
-          "goalDifference": 0,
-          "points": 22,
+          "won": 5,
+          "draw": 6,
+          "lost": 5,
+          "goalsFor": 22,
+          "goalsAgainst": 18,
+          "goalDifference": 4,
+          "points": 21,
           "form": []
         },
         {
@@ -2095,7 +2095,7 @@
         {
           "position": 13,
           "team": "Le Mans FC",
-          "crest": "https://crests.football-data.org/535.png",
+          "crest": "https://upload.wikimedia.org/wikipedia/en/5/57/Le_Mans_FC_logo.svg",
           "played": 14,
           "won": 3,
           "draw": 6,
